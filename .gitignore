@@ -1,0 +1,22 @@
+# Datos crudos (demasiado grandes / no redistribuibles)
+data/*.mat
+data/*.npy
+
+# Cachés de preprocesado (se regeneran automáticamente)
+# Excluir splits de entrenamiento (superan el límite de 100MB de GitHub)
+# val_ y test_ se mantienen porque son necesarios para m_eval.py / m_evalNIST.py
+processed/train_*.npy
+
+# Entornos virtuales
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
